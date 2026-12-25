@@ -28,7 +28,7 @@ footer{padding:1.6rem 3rem}h2{font-size:2rem}
 <p class="eyebrow">ECONOMICS OF MENTAL HEALTH AND WELL-BEING</p>
 <h1>HE3125 AI Tutor</h1>
 <p class="position">If your salary went up by 10% but everyone else’s went up by 20%, would you be happier at work?</p>
-<p class="bio">I built this ChatGPT tutor to help you work through questions like this across all 12 lectures. It asks you to explain your reasoning, offers hints when you get stuck and gives you a new example to see whether the idea carries over.</p>
+<p class="bio">Choose <strong>Teach me</strong> to work through an idea together, <strong>Test me</strong> to practise one question at a time, or <strong>Explain it to me</strong> for a direct answer with an example.</p>
 <div class="actions"><a class="button" href="#free">Start with free ChatGPT</a><a href="#install">Download the plugin</a></div>
 </div>
 <figure><img src="HE3125-QR.png" width="180" height="180" alt="QR code linking to this page"><figcaption><a download href="HE3125-QR.png">Download QR code</a></figcaption></figure>
@@ -37,9 +37,9 @@ footer{padding:1.6rem 3rem}h2{font-size:2rem}
 <div><h2>Use free ChatGPT</h2><p>No plugin or paid subscription needed. This prompt gives ChatGPT a topic and a way to tutor you. It doesn’t include my slides or readings.</p>
 <p class="note">Free accounts have <a href="https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq">usage limits</a>. You can keep practising with the <a href="#practice">questions below</a> if you reach yours.</p></div>
 <div class="setup">
-<ol><li>Choose a lecture or mixed revision and copy the prompt.</li>
+<ol><li>Choose a topic and a mode, then copy the prompt.</li>
 <li>Open a new chat in <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a>, paste the prompt and send it.</li>
-<li>Answer the first question in your own words. If you’re stuck, ask for a hint.</li></ol>
+<li>Switch whenever you like. Try “Explain this one” during a quiz or “Now test me” after an explanation.</li></ol>
 <div class="promptbox">
 <div id="chooser" hidden><label for="topic">What would you like to practise?</label>
 <select id="topic"><option value="0">Mixed revision across all 12 lectures</option>
@@ -54,17 +54,22 @@ footer{padding:1.6rem 3rem}h2{font-size:2rem}
 <option value="9">Lecture 9 – Mental health and resilience over the life course</option>
 <option value="10">Lecture 10 – Affective forecasting</option>
 <option value="11">Lecture 11 – Emotions and decision-making</option>
-<option value="12">Lecture 12 – Well-being and public policy</option></select></div>
+<option value="12">Lecture 12 – Well-being and public policy</option></select>
+<label for="mode">How would you like to learn?</label>
+<select id="mode"><option>Teach me</option><option>Test me</option><option>Explain it to me</option></select></div>
 <div class="actions"><button type="button" class="button" id="copy" hidden>Copy prompt</button><a href="https://chatgpt.com/" target="_blank" rel="noopener">Open ChatGPT ↗</a></div>
 <p role="status" id="status"></p>
 <label for="prompt">Your prompt</label>
-<textarea id="prompt" readonly rows="7" spellcheck="false">Act as my HE3125 Economics of Mental Health and Well-Being tutor. Start with a short, realistic example and ask me one question. Wait for my answer.
+<textarea id="prompt" readonly rows="7" spellcheck="false">Selected mode — Teach me
+Act as my HE3125 Economics of Mental Health and Well-Being tutor. Follow the selected mode immediately. I can change modes in plain language at any time. Keep the same example and my place in the chat when I switch.
 
-Ask how I reached my answer, even if I guessed correctly. If I get stuck, give me a small hint. If I’m still confused, explain in plain English with a worked example. Then check whether I can apply the idea to a different situation. Challenge causal claims by asking what comparison would establish them.
+Teach me — Start with one short question about a concrete example. Wait, then guide me using my reasoning and explain any gaps.
+Test me — Ask one new question at a time and wait. Don't reveal the answer first. Probe my reasoning and distinguish independent answers from assisted ones.
+Explain it to me — Answer directly with a plain explanation and a worked example. No preliminary question. An optional check can follow.
 
-Use my notes when I provide them. Otherwise, label examples as hypothetical and never invent slide numbers, citations or results. For assessed work, teach with a different example. When I finish, tell me what I could do independently, where I needed help and what to revise next.
+In Teach or Test, if I struggle once, simplify the same question. After two unsuccessful replies, explain directly. If I say “just tell me”, “explain this one” or I’m frustrated, explain immediately. For a one-off explanation during a quiz, offer to resume afterwards. Answer factual questions directly. Never invent citations, slide numbers or results. Use my notes when available and label hypothetical examples. For assessed work, teach with a different example. When I finish, summarise what I did independently and one thing to revise.
 
-Give me mixed practice across these topics, one at a time.
+Use these topics for mixed revision. Begin with one idea.
 1. Preferences and utility
 2. Measuring well-being
 3. Income and well-being
@@ -77,14 +82,14 @@ Give me mixed practice across these topics, one at a time.
 10. Affective forecasting
 11. Emotions and decision-making
 12. Well-being and public policy</textarea>
-<noscript>Copy the prompt manually and add the topic you want to practise.</noscript>
+<noscript>Copy the prompt manually and change the first line to your preferred mode.</noscript>
 </div>
 <p class="note">Paste the prompt again when you start a new chat. For feedback on a particular slide, include the relevant excerpt if you’re allowed to share it.</p>
 </div></section>
 <section class="cols" id="install">
 <div><h2>Install the plugin</h2><p>For built-in teaching notes and reading links, use the Student Edition if your account supports ZIP imports.</p></div>
-<div><a class="button" href="HE3125_Tutor_Student_Edition.zip" download>Download Student Edition <span class="format">ZIP · 48 KB</span></a>
-<p class="note">Version 1.1.0 · Updated 24 December 2026</p>
+<div><a class="button" href="HE3125_Tutor_Student_Edition.zip" download>Download Student Edition <span class="format">ZIP · 49 KB</span></a>
+<p class="note">Version 1.4.0 · Updated 25 December 2026</p>
 <ol>
 <li>Download the Student Edition. Keep the ZIP file compressed.</li>
 <li>Sign in to <a href="https://chatgpt.com/plugins">ChatGPT on the web and open Plugins</a>. Select <strong>Add ZIP file</strong> and choose the downloaded file.</li>
@@ -94,11 +99,11 @@ Give me mixed practice across these topics, one at a time.
 <p class="note">Your copy won’t update automatically. Return here to download a newer version.</p></div>
 </section>
 <section class="cols" id="practice">
-<div><h2>Try a question</h2><p>Pick one prompt and paste it into your chat. Give your own answer before asking for a hint.</p></div>
+<div><h2>Try a question</h2><p>Pick one prompt and paste it into your chat. You can use these examples with either version.</p></div>
 <div>
-<blockquote>My pay rose by 10% and my colleagues’ pay rose by 20%. Test whether I can distinguish social comparison from hedonic adaptation. Ask one question at a time.</blockquote>
-<blockquote>In the happiness and productivity experiment, what did the researchers actually randomise? Challenge my reasoning about what they can conclude.</blockquote>
-<blockquote>I have ten minutes. Give me a mix of questions from the 12 lectures. At the end, tell me which ideas I applied independently and where I needed help.</blockquote>
+<blockquote>Teach me how to distinguish social comparison from hedonic adaptation. My pay rose by 10% and my colleagues’ pay rose by 20%.</blockquote>
+<blockquote>Explain it to me. In the happiness and productivity experiment, why does it matter what the researchers randomised?</blockquote>
+<blockquote>Test me. I have ten minutes. Give me a mix of questions from the 12 lectures. At the end, tell me which ideas I applied independently and where I needed help.</blockquote>
 </div>
 </section>
 <section class="cols"><h2>Using the readings</h2><div><p>The Student Edition includes teaching notes and selected reading links. For a specific graph or regression table, provide the relevant page if you have permission to share it. The full papers and lecture slides are not included.</p><p>Check the tutor’s claims against the original materials, especially numerical results. Use it for practice and follow the course rules for assessed work.</p></div></section>
@@ -109,14 +114,18 @@ const topic = document.getElementById('topic');
 const field = document.getElementById('prompt');
 const copy = document.getElementById('copy');
 const message = document.getElementById('status');
-const mixed = field.value;
-const common = mixed.slice(0, mixed.indexOf('Give me mixed practice'));
+const mode = document.getElementById('mode');
+const template = field.defaultValue;
+const splitAt = template.indexOf('Use these topics for mixed revision.');
 function refresh(){
-  field.value = topic.selectedIndex === 0 ? mixed : 'Focus on ' + topic.options[topic.selectedIndex].text + '.\n\n' + common.trim();
+  const selection = 'Selected mode — ' + mode.options[mode.selectedIndex].text;
+  const focus = topic.selectedIndex === 0 ? template.slice(splitAt) : 'Focus on ' + topic.options[topic.selectedIndex].text + '.';
+  field.value = selection + '\n' + template.slice(template.indexOf('\n')+1,splitAt) + focus;
   field.scrollTop = 0;
   message.textContent = '';
 }
 topic.addEventListener('change', refresh);
+mode.addEventListener('change', refresh);
 copy.addEventListener('click', async () => {
   try {
     await navigator.clipboard.writeText(field.value);
