@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HE3034 AI Tutor | Nick Powdthavee</title>
+<meta name="description" content="Use Gemini, free ChatGPT or the HE3034 AI Tutor Student Edition to practise the economics of education, one question at a time.">
+<link rel="stylesheet" href="../styles.css">
+<style>
+main,header,footer{max-width:1100px}
+.lead{display:grid;grid-template-columns:minmax(0,1fr) 180px;gap:4rem;align-items:center}
+h1{margin-bottom:1rem}.position{max-width:38rem}
+figure{margin:0;text-align:center}figure img{width:100%;display:block}figcaption,.note{font-size:.9rem;color:var(--muted)}.note{margin:1rem 0 0}
+section{padding:3.25rem 0}.cols{display:grid;grid-template-columns:1fr 1.8fr;gap:2.5rem}
+ol{padding-left:1.3rem;margin-top:0}li{padding-left:.35rem;margin-bottom:.65rem}li::marker{color:var(--blue);font-weight:700}
+blockquote{margin:0 0 1rem;padding:1.1rem 1.35rem;border-left:3px solid var(--blue);background:var(--pale);font:1.15rem/1.5 Georgia,serif}
+footer{padding:1.6rem 3rem}h2{font-size:2rem}
+@media(max-width:760px){.cols,.lead{grid-template-columns:1fr;gap:.8rem}figure{display:none}h2{margin-bottom:.6rem}section{padding:2.25rem 0}.button{gap:.8rem}footer{padding:1.5rem}h1{font-size:2.55rem}}
+.cols>*{min-width:0}.actions{display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:center}.promptbox{padding:clamp(1rem,3vw,1.6rem);background:var(--pale)}label{display:block;color:var(--navy);font-weight:650;margin-bottom:.4rem}select,textarea{font:inherit;color:var(--ink);width:100%;padding:.65rem;border:1px solid #8496a6;background:white;border-radius:3px}select{margin-bottom:1rem;white-space:normal}textarea{resize:vertical;display:block;line-height:1.5}button{font:inherit;cursor:pointer;border:0}button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #ca8b22;outline-offset:3px}[hidden]{display:none!important}#status{color:var(--blue);margin:.8rem 0;font-size:.94rem}.actions .button{flex-wrap:wrap;gap:.35rem 1rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="wordmark" href="../">NICK POWDTHAVEE</a><nav aria-label="Page navigation"><a href="../#teaching">Teaching</a><a href="#gemini">Gemini</a><a href="#free">Free ChatGPT</a><a href="#install">Plugin</a><a href="#practice">Practice questions</a></nav></header>
+<main id="main">
+<section class="lead">
+<div>
+<p class="eyebrow">ECONOMICS OF EDUCATION</p>
+<h1>HE3034 AI Tutor</h1>
+<p class="position">Could a degree raise your wages even if it taught you nothing?</p>
+<p class="bio">Choose <strong>Teach me</strong> to work through an idea together, <strong>Test me</strong> to practise one question at a time, or <strong>Explain it to me</strong> for a direct answer with an example.</p>
+<div class="actions"><a class="button" href="#gemini">Gemini for NTU students</a><a href="#free">Free ChatGPT</a><a href="#install">ChatGPT plugin</a></div>
+</div>
+<figure><img src="HE3034-QR.png" width="180" height="180" alt="QR code linking to this page"><figcaption><a download href="HE3034-QR.png">Download QR code</a></figcaption></figure>
+</section>
+<section class="cols" id="gemini">
+<div><h2>Use Gemini at NTU</h2><p>The Gemini Skill includes teaching notes and reading links for all 12 lectures. Install it once on a computer using your NTU Google account.</p>
+<p class="note">If you don’t see Skills or Upload, try the <a href="#free">free ChatGPT prompt</a> below.</p></div>
+<div><a class="button" href="he3034-ai-tutor-v1.0.zip" download>Download Gemini Skill <span class="format">ZIP · 13 KB</span></a>
+<p class="note">Version 1.0 · 29 December 2026</p>
+<ol><li>Download the ZIP and leave it compressed.</li>
+<li>Sign in to <a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini</a>. Open <strong>Customize → Skills</strong>. Look under <strong>More</strong> if Customize is hidden.</li>
+<li>Choose <strong>Create → Upload</strong>, select the ZIP, then click <strong>Upload</strong>. Review the Skill and click <strong>Create</strong>.</li>
+<li>Find <strong>he3034-ai-tutor</strong> under Installed. Open its <strong>⋯</strong> menu and select <strong>Use now</strong>.</li></ol>
+<p>Try “I don’t understand why education can raise wages without raising productivity.” You can switch to “Explain it to me” or “Test me with a new example” at any time.</p>
+<p class="note">For updates, download the latest ZIP here and choose <strong>⋯ → Replace skill</strong>.</p></div>
+</section>
+<section class="cols" id="free">
+<div><h2>Use free ChatGPT</h2><p>No plugin or paid subscription needed. This prompt gives ChatGPT a topic and a way to tutor you. It doesn’t include my slides or readings.</p>
+<p class="note">Free accounts have <a href="https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq">usage limits</a>. You can keep practising with the <a href="#practice">questions below</a> if you reach yours.</p></div>
+<div class="setup">
+<ol><li>Choose a topic and a mode, then copy the prompt.</li>
+<li>Open a new chat in <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a>, paste the prompt and send it.</li>
+<li>Switch whenever you like. Try “Explain this one” during a quiz or “Now test me” after an explanation.</li></ol>
+<div class="promptbox">
+<div id="chooser" hidden><label for="topic">What would you like to practise?</label>
+<select id="topic"><option value="0">Mixed revision across all 12 lectures</option>
+<option value="1">Lecture 1 – Investment, training and signalling</option>
+<option value="2">Lecture 2 – Returns to education I</option>
+<option value="3">Lecture 3 – Returns to education II</option>
+<option value="4">Lecture 4 – Non-pecuniary returns</option>
+<option value="5">Lecture 5 – Skill formation I</option>
+<option value="6">Lecture 6 – Skill formation II</option>
+<option value="7">Lecture 7 – Teachers</option>
+<option value="8">Lecture 8 – Class size, peers and rank</option>
+<option value="9">Lecture 9 – Choice and vouchers</option>
+<option value="10">Lecture 10 – Incentives</option>
+<option value="11">Lecture 11 – Locus of control, grit and aspirations</option>
+<option value="12">Lecture 12 – AI in education</option></select>
+<label for="mode">How would you like to learn?</label>
+<select id="mode"><option>Teach me</option><option>Test me</option><option>Explain it to me</option></select></div>
+<div class="actions"><button type="button" class="button" id="copy" hidden>Copy prompt</button><a href="https://chatgpt.com/" target="_blank" rel="noopener">Open ChatGPT ↗</a></div>
+<p role="status" id="status"></p>
+<label for="prompt">Your prompt</label>
+<textarea id="prompt" readonly rows="7" spellcheck="false">Selected mode — Teach me
+Act as my HE3034 Economics of Education tutor. Follow the selected mode immediately. I can change modes in plain language at any time. Keep the same example and my place in the chat when I switch.
+
+Teach me — Start with one short question about a concrete example. Wait, then guide me using my reasoning and explain any gaps.
+Test me — Ask one new question at a time and wait. Don't reveal the answer first. Probe my reasoning and distinguish independent answers from assisted ones.
+Explain it to me — Answer directly with a plain explanation and a worked example. No preliminary question. An optional check can follow.
+
+In Teach or Test, if I struggle once, simplify the same question. After two unsuccessful replies, explain directly. If I say “just tell me”, “explain this one” or I’m frustrated, explain immediately. For a one-off explanation during a quiz, offer to resume afterwards. Answer factual questions directly. Never invent citations, slide numbers or results. For empirical questions, help me identify the treatment, comparison group, outcome, units and causal assumptions. Use my notes when available and label hypothetical examples. For assessed work, teach with a different example. When I finish, summarise what I did independently and one thing to revise.
+
+Use these topics for mixed revision. Begin with one idea.
+1. Investment, training and signalling
+2. Returns to education I
+3. Returns to education II
+4. Non-pecuniary returns
+5. Skill formation I
+6. Skill formation II
+7. Teachers
+8. Class size, peers and rank
+9. Choice and vouchers
+10. Incentives
+11. Locus of control, grit and aspirations
+12. AI in education</textarea>
+<noscript>Copy the prompt manually and change the first line to your preferred mode.</noscript>
+</div>
+<p class="note">Paste the prompt again when you start a new chat. For feedback on a particular slide, include the relevant excerpt if you’re allowed to share it.</p>
+</div></section>
+<section class="cols" id="install">
+<div><h2>Install the ChatGPT plugin</h2><p>For built-in teaching notes and reading links, use the Student Edition if your account supports ZIP imports.</p></div>
+<div><a class="button" href="HE3034_Tutor_Student_Edition.zip" download>Download Student Edition <span class="format">ZIP · 14 KB</span></a>
+<p class="note">Version 1.0.0 · Updated 29 December 2026</p>
+<ol>
+<li>Download the Student Edition. Keep the ZIP file compressed.</li>
+<li>Sign in to <a href="https://chatgpt.com/plugins">ChatGPT on the web and open Plugins</a>. Select <strong>Add ZIP file</strong> and choose the downloaded file.</li>
+<li>Start a new chat, select <strong>HE3034 AI Tutor – Student Edition</strong> and try a question below.</li>
+</ol>
+<p>If you don’t see <strong>Add ZIP file</strong>, your account or workspace may restrict uploads. Use the <a href="#free">free ChatGPT prompt</a> instead. <a href="https://help.openai.com/en/articles/20001256-plugins-in-chatgpt">ChatGPT plugin help</a></p>
+<p class="note">Your copy won’t update automatically. Return here to download a newer version.</p></div>
+</section>
+<section class="cols" id="practice">
+<div><h2>Try a question</h2><p>Pick one prompt and paste it into your chat. You can use these examples with any of the three options.</p></div>
+<div>
+<blockquote>Teach me why a school lottery can tell us something that comparing pupils at two schools can’t.</blockquote>
+<blockquote>Explain it to me. If AI improves homework scores, how could we find out whether students learnt more?</blockquote>
+<blockquote>Give me a difficult practice exam question connecting signalling, skill formation and AI in education (Lectures 1, 6 and 12). Wait for my answer before giving feedback.</blockquote>
+<blockquote>Test me. I have ten minutes. Give me a mix of questions from the 12 lectures. At the end, tell me which ideas I applied independently and where I needed help.</blockquote>
+</div>
+</section>
+<section class="cols"><h2>Using the readings</h2><div><p>The Gemini tutor and the Student Edition include teaching notes and selected reading links. For a specific graph or regression table, provide the relevant page if you have permission to share it. The full papers and lecture slides are not included.</p><p>Check the tutor’s claims against the original materials, especially numerical results. Use it for practice and follow the course rules for assessed work.</p></div></section>
+</main>
+<footer><a href="../#teaching">← Back to teaching</a><a href="HE3034-QR.png" download>QR code for slides</a></footer>
+<script>
+const topic = document.getElementById('topic');
+const field = document.getElementById('prompt');
+const copy = document.getElementById('copy');
+const message = document.getElementById('status');
+const mode = document.getElementById('mode');
+const template = field.defaultValue;
+const splitAt = template.indexOf('Use these topics for mixed revision.');
+function refresh(){
+  const selection = 'Selected mode — ' + mode.options[mode.selectedIndex].text;
+  const focus = topic.selectedIndex === 0 ? template.slice(splitAt) : 'Focus on ' + topic.options[topic.selectedIndex].text + '.';
+  field.value = selection + '\n' + template.slice(template.indexOf('\n')+1,splitAt) + focus;
+  field.scrollTop = 0;
+  message.textContent = '';
+}
+topic.addEventListener('change', refresh);
+mode.addEventListener('change', refresh);
+copy.addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(field.value);
+    message.textContent = 'Copied. Paste it into a new ChatGPT chat.';
+  } catch {
+    field.focus();
+    field.select();
+    message.textContent = 'Select the prompt and copy it manually using your device’s Copy command.';
+  }
+});
+document.getElementById('chooser').hidden = false;
+copy.hidden = false;
+refresh();
+</script>
+</body></html>
+
